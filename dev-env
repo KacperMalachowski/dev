@@ -133,7 +133,7 @@ update_files() {
 
             log ">>> Copying env: cp $1/${c#./} $directory"
             if [[ $dry_run == "0" ]]; then
-                cp -r "./$c" "$directory"
+                cp -R "./$c" "$directory"
             fi
         done
     )
